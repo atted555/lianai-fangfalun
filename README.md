@@ -18,7 +18,6 @@
 - [第四卷（109 篇）](zhiguo-lianzai-xue-desensitized-vol4.txt)
 - [第五卷（91 篇）](zhiguo-lianzai-xue-desensitized-vol5.txt)
 
-下载页：https://atted555.github.io/zhiguo-lianzai-xue/
 
 ## 说明
 
